@@ -1,11 +1,10 @@
 PODS:
-  - Capacitor (8.6.3):
-    - CapacitorCordova
-  - CapacitorApp (8.1.2):
+  - Capacitor (9.2.0)
+  - CapacitorApp (9.0.2):
     - Capacitor
-  - CapacitorBrowser (8.0.5):
+  - CapacitorBrowser (9.0.2):
     - Capacitor
-  - CapacitorClipboard (8.0.1):
+  - CapacitorClipboard (9.0.2):
     - Capacitor
   - CapacitorCommunityPrivacyScreen (6.1.0):
     - Capacitor
@@ -13,17 +12,16 @@ PODS:
     - Capacitor
     - SQLCipher
     - ZIPFoundation
-  - CapacitorCordova (8.6.3)
-  - CapacitorFilesystem (8.1.5):
+  - CapacitorFilesystem (9.0.0):
     - Capacitor
     - IONFilesystemLib (= 2.0.1)
-  - CapacitorHaptics (8.0.2):
+  - CapacitorHaptics (9.0.0):
     - Capacitor
-  - CapacitorKeyboard (8.0.6):
+  - CapacitorKeyboard (9.0.0):
     - Capacitor
-  - CapacitorStatusBar (8.0.4):
+  - CapacitorStatusBar (9.0.2):
     - Capacitor
-  - CapgoCapacitorShareTarget (8.0.68):
+  - CapgoCapacitorShareTarget (8.0.70):
     - Capacitor
   - IONFilesystemLib (2.0.1)
   - SQLCipher (4.10.0):
@@ -40,7 +38,6 @@ DEPENDENCIES:
   - "CapacitorClipboard (from `../../node_modules/@capacitor/clipboard`)"
   - "CapacitorCommunityPrivacyScreen (from `../../node_modules/@capacitor-community/privacy-screen`)"
   - "CapacitorCommunitySqlite (from `../../node_modules/@capacitor-community/sqlite`)"
-  - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
   - "CapacitorFilesystem (from `../../node_modules/@capacitor/filesystem`)"
   - "CapacitorHaptics (from `../../node_modules/@capacitor/haptics`)"
   - "CapacitorKeyboard (from `../../node_modules/@capacitor/keyboard`)"
@@ -66,8 +63,6 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor-community/privacy-screen"
   CapacitorCommunitySqlite:
     :path: "../../node_modules/@capacitor-community/sqlite"
-  CapacitorCordova:
-    :path: "../../node_modules/@capacitor/ios"
   CapacitorFilesystem:
     :path: "../../node_modules/@capacitor/filesystem"
   CapacitorHaptics:
@@ -80,22 +75,21 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capgo/capacitor-share-target"
 
 SPEC CHECKSUMS:
-  Capacitor: 25815a259c80262559f9948d4e0f9513e242cea2
-  CapacitorApp: 7b7e43debe505bc61beedb83796aa1368c86078b
-  CapacitorBrowser: f94f92654e92a97981bf346b3681af76527dace0
-  CapacitorClipboard: c75fdaa6e622111119f35e7914ecfc67b05efecb
+  Capacitor: 6affe93abfb3564dcf46873da037b79c8c9aa841
+  CapacitorApp: 7a7b06d9bb54e629b82bc00257dc4ff129c6763e
+  CapacitorBrowser: 1349ea902f98fc1ed9caef8da1504d33f2474eb0
+  CapacitorClipboard: 24c812e49695324305fa049bf0c8a43b02bdebae
   CapacitorCommunityPrivacyScreen: cb86c2e384d6dcbad8482814c3538b87fb55cc9b
   CapacitorCommunitySqlite: 785553c54e52da62d058238d4571db5692c022c4
-  CapacitorCordova: f626648e769cb79faff38be441cc1b658665985a
-  CapacitorFilesystem: e3bc7123acb1554df1b7b099fa5847064b9e1bd4
-  CapacitorHaptics: 296f771ecd89c7a1bd92a7b6826a7d268e2e70f5
-  CapacitorKeyboard: f9e85e685082e9f63404de15db4a4291448b0912
-  CapacitorStatusBar: ff844df1f126da6c4fbc4028272425fa3a91e7e3
-  CapgoCapacitorShareTarget: fe91014fca78375865f3b2dc5584a57874d86bf2
+  CapacitorFilesystem: a8855b604ae1228e6a2239a7e362e9327d58e51f
+  CapacitorHaptics: 180b7d3726681c916015a89d56ea460f03d4d6d5
+  CapacitorKeyboard: e83f70475eba1ad40d04ea1bc91789a844058d76
+  CapacitorStatusBar: d5438de431bd3b98883d4a465f28c44b801c83f4
+  CapgoCapacitorShareTarget: 4a17b3ec6aa06e60ee11ad0822e07716488fadd5
   IONFilesystemLib: 306469e4c563f61de82d7bca2bbfed9e64d1b2d2
   SQLCipher: eb79c64049cb002b4e9fcb30edb7979bf4706dfc
   ZIPFoundation: dfd3d681c4053ff7e2f7350bc4e53b5dba3f5351
 
-PODFILE CHECKSUM: c8c79d6dc951dd0841cfcf3849a2a4aeb507d0d8
+PODFILE CHECKSUM: 17c9d7cd681605175a1b07c76aed615f682af658
 
 COCOAPODS: 1.17.0
