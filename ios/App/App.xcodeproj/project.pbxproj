@@ -16,6 +16,7 @@
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
 		53E6D92696FE42808EDA44F3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6B6854B257764378BC1D04DE /* PrivacyInfo.xcprivacy */; };
+		5961117630E3FD5A00C92BB8 /* CapApp-SPM in Frameworks */ = {isa = PBXBuildFile; productRef = 5961117530E3FD5A00C92BB8 /* CapApp-SPM */; };
 		59FA1C572F26D9E300438282 /* ShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 59FA1C4D2F26D9E300438282 /* ShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		62402BC75C5B4F32B936E1F4 /* CapacitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A86752C24AB4040803D88F4 /* CapacitorView.swift */; };
 /* End PBXBuildFile section */
@@ -81,6 +82,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5961117630E3FD5A00C92BB8 /* CapApp-SPM in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -103,6 +105,7 @@
 				59FA1C4E2F26D9E300438282 /* ShareExtension */,
 				504EC3051FED79650016851F /* Products */,
 				6B6854B257764378BC1D04DE /* PrivacyInfo.xcprivacy */,
+				5961117430E3FD5A00C92BB8 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -132,6 +135,13 @@
 			path = App;
 			sourceTree = "<group>";
 		};
+		5961117430E3FD5A00C92BB8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -150,6 +160,9 @@
 				59FA1C562F26D9E300438282 /* PBXTargetDependency */,
 			);
 			name = "Webful PasswordMaker";
+			packageProductDependencies = (
+				5961117530E3FD5A00C92BB8 /* CapApp-SPM */,
+			);
 			productName = App;
 			productReference = 504EC3041FED79650016851F /* Webful PasswordMaker.app */;
 			productType = "com.apple.product-type.application";
@@ -586,6 +599,14 @@
 			relativePath = "CapApp-SPM";
 		};
 /* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5961117530E3FD5A00C92BB8 /* CapApp-SPM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 59B051E030D4A63600A9D74D /* XCLocalSwiftPackageReference "CapApp-SPM" */;
+			productName = "CapApp-SPM";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 504EC2FC1FED79650016851F /* Project object */;
 }
